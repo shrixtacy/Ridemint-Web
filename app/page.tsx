@@ -235,9 +235,9 @@ export default function Home() {
           </AnimatedSection>
           <div className="grid grid-cols-1 md:grid-cols-3">
             {[
-              { text: "\"I've struggled with helmet acne for years. RIDEMINT completely changed my daily commute. It's a game-changer.\"", author: "Alex Chen", role: "Daily Commuter" },
-              { text: "\"The ease of use and the fact it removes odors in under 10 minutes makes this an essential piece of tech for any enthusiast.\"", author: "Sarah Jenkins", role: "Track Rider" },
-              { text: "\"You don't realize how dirty your helmet is until you experience the pure freshness of a RIDEMINT cycle. Incredible.\"", author: "Marcus Thorne", role: "Touring Motorcyclist" }
+              { text: "I've struggled with helmet acne for years. RIDEMINT completely changed my daily commute. It's a game-changer.", author: "Arnab Biswal", role: "Daily Commuter" },
+              { text: "The ease of use and the fact it removes odors in under 10 minutes makes this an essential piece of tech for any enthusiast.", author: "Rudra Narayan Panda", role: "Track Rider" },
+              { text: "You don't realize how dirty your helmet is until you experience the pure freshness of a RIDEMINT cycle. Incredible.", author: "Ayushman Behera", role: "Touring Motorcyclist" }
             ].map((t, i) => (
               <AnimatedSection key={i} delay={i * 0.1} className="p-10 border-b md:border-b-0 border-r border-warm-gray last:border-b-0 last:border-r-0 flex flex-col justify-between min-h-[300px]">
                 <p className="text-charcoal/80 leading-relaxed text-sm italic mb-8">"{t.text}"</p>

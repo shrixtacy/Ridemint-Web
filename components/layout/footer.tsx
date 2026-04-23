@@ -17,8 +17,11 @@ export function Footer() {
                 className="object-contain object-left"
               />
             </div>
-            <p className="text-charcoal/60 text-[12px] leading-relaxed max-w-xs">
+            <p className="text-charcoal/60 text-[12px] leading-relaxed max-w-xs mb-4">
               Premium helmet sanitization technology for the modern rider. Elevating hygiene, extending gear life, and protecting your skin.
+            </p>
+            <p className="text-charcoal/80 text-[12px] font-medium">
+              Made with ❤️ in ODISHA
             </p>
           </div>
 
