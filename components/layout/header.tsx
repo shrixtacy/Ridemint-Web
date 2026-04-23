@@ -1,12 +1,19 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Menu } from 'lucide-react';
 
 export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-white border-b border-warm-gray">
       <div className="max-w-7xl mx-auto px-10 h-20 flex items-center justify-between">
-        <Link href="/" className="text-2xl font-bold tracking-tighter text-forest">
-          RIDEMINT
+        <Link href="/" className="relative h-12 w-32">
+          <Image 
+            src="/RI EMINT.png" 
+            alt="RIDEMINT Logo" 
+            fill
+            className="object-contain object-left"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav */}

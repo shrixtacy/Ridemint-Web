@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -8,7 +9,14 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-10">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 mb-16">
           <div className="md:col-span-1">
-            <h3 className="text-2xl font-bold tracking-tighter text-forest mb-4">RIDEMINT</h3>
+            <div className="relative h-12 w-32 mb-4">
+              <Image 
+                src="/RI EMINT.png" 
+                alt="RIDEMINT Logo" 
+                fill
+                className="object-contain object-left"
+              />
+            </div>
             <p className="text-charcoal/60 text-[12px] leading-relaxed max-w-xs">
               Premium helmet sanitization technology for the modern rider. Elevating hygiene, extending gear life, and protecting your skin.
             </p>
