@@ -28,11 +28,10 @@ export default function Home() {
         </AnimatedSection>
         <AnimatedSection delay={0.2} className="md:col-span-7 relative h-[50vh] md:h-auto min-h-[400px] w-full bg-warm-gray/10">
           <Image 
-            src="https://picsum.photos/seed/rideminth1/1200/1600?grayscale" 
+            src="/Create_a_premium_202604231314.jpeg" 
             alt="RIDEMINT Premium Sanitizer" 
             fill 
-            className="object-cover"
-            referrerPolicy="no-referrer"
+            className="object-cover object-top"
             priority
           />
         </AnimatedSection>
@@ -43,11 +42,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-stretch">
           <AnimatedSection className="relative aspect-square md:aspect-auto w-full md:border-r border-warm-gray">
             <Image 
-              src="https://picsum.photos/seed/rideminta/800/1000?grayscale" 
+              src="/Create_a_premium_202604231308.jpeg" 
               alt="RIDEMINT Technology Experience" 
               fill 
               className="object-cover"
-              referrerPolicy="no-referrer"
             />
           </AnimatedSection>
           <AnimatedSection delay={0.2} className="flex flex-col justify-center p-10 md:p-20">
@@ -170,11 +168,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 items-stretch">
           <AnimatedSection delay={0.2} className="md:col-span-6 order-2 md:order-1 relative aspect-[4/3] md:aspect-auto w-full md:border-r border-warm-gray/20">
             <Image 
-              src="https://picsum.photos/seed/ridemintcare/1000/750?grayscale" 
+              src="/Create_a_premium_202604231311.jpeg" 
               alt="Care about hygiene" 
               fill 
               className="object-cover"
-              referrerPolicy="no-referrer"
             />
           </AnimatedSection>
           <AnimatedSection className="md:col-span-6 order-1 md:order-2 p-10 md:p-20 flex flex-col justify-center">
@@ -297,28 +294,50 @@ export default function Home() {
               Elevate your standards.
             </h2>
             <p className="mt-4 text-charcoal/70 text-sm">Partner with us or inquire about bringing RIDEMINT to your space.</p>
+            
+            <div className="mt-8 flex flex-col sm:flex-row gap-6 text-sm">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 flex items-center justify-center border border-forest text-forest">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <div className="text-[10px] font-bold uppercase tracking-widest text-charcoal/50 mb-1">Email</div>
+                  <a href="mailto:ridemint.in@gmail.com" className="text-charcoal hover:text-forest transition-colors">ridemint.in@gmail.com</a>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 flex items-center justify-center border border-forest text-forest">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div className="text-[10px] font-bold uppercase tracking-widest text-charcoal/50 mb-1">Phone</div>
+                  <a href="tel:+919668667078" className="text-charcoal hover:text-forest transition-colors">+91-9668667078</a>
+                </div>
+              </div>
+            </div>
           </AnimatedSection>
 
           <AnimatedSection delay={0.2} className="bg-white p-10 border border-warm-gray">
-            <form className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <form className="grid grid-cols-1 md:grid-cols-2 gap-8" suppressHydrationWarning>
               <div className="space-y-4">
                 <label className="text-[10px] font-bold uppercase tracking-widest text-charcoal/80">Full Name</label>
-                <input type="text" className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none placeholder:text-charcoal/30" placeholder="John Doe" />
+                <input type="text" className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none placeholder:text-charcoal/30" placeholder="John Doe" suppressHydrationWarning />
               </div>
               <div className="space-y-4">
                 <label className="text-[10px] font-bold uppercase tracking-widest text-charcoal/80">Email</label>
-                <input type="email" className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none placeholder:text-charcoal/30" placeholder="john@example.com" />
+                <input type="email" className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none placeholder:text-charcoal/30" placeholder="john@example.com" suppressHydrationWarning />
               </div>
               <div className="space-y-4 md:col-span-2">
                 <label className="text-[10px] font-bold uppercase tracking-widest text-charcoal/80">Phone</label>
-                <input type="tel" className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none placeholder:text-charcoal/30" placeholder="+1 (555) 000-0000" />
+                <input type="tel" className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none placeholder:text-charcoal/30" placeholder="+1 (555) 000-0000" suppressHydrationWarning />
               </div>
               <div className="space-y-4 md:col-span-2">
                 <label className="text-[10px] font-bold uppercase tracking-widest text-charcoal/80">Message</label>
-                <textarea rows={4} className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none resize-none placeholder:text-charcoal/30" placeholder="How can we help you?"></textarea>
+                <textarea rows={4} className="w-full bg-transparent border-b border-charcoal/20 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none resize-none placeholder:text-charcoal/30" placeholder="How can we help you?" suppressHydrationWarning></textarea>
               </div>
               <div className="md:col-span-2 mt-8">
-                <button type="button" className="inline-flex px-8 py-4 bg-forest text-white text-[11px] font-bold uppercase tracking-widest hover:bg-olive transition-colors items-center justify-center gap-3">
+                <button type="button" className="inline-flex px-8 py-4 bg-forest text-white text-[11px] font-bold uppercase tracking-widest hover:bg-olive transition-colors items-center justify-center gap-3" suppressHydrationWarning>
                   Submit Inquiry <ArrowRight className="w-3 h-3" />
                 </button>
               </div>
